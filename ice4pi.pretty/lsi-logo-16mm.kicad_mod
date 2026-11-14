@@ -1,5 +1,5 @@
 (module ice4pi:lsi-logo-16mm (layer F.Cu) (tedit 60138257)
-  (descr "Imported from /home/vladimir/lsi/logo-kicad-3-with-holes.svg")
+  (descr "Lightside Instruments logo, 16 mm, silkscreen only")
   (tags svg2mod)
   (attr virtual)
   (fp_text reference svg2mod (at 0 -4.345797) (layer F.SilkS) hide

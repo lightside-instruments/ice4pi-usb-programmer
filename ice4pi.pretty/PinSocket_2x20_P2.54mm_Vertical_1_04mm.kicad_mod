@@ -1,5 +1,5 @@
 (module Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical (layer F.Cu) (tedit 5A19A433)
-  (descr "Through hole straight socket strip, 2x20, 2.54mm pitch, double cols (from Kicad 4.0.7), script generated")
+  (descr "ice4pi USB programmer socket, 2x20, 2.54 mm pitch, 1.04 mm drills")
   (tags "Through hole socket strip THT 2x20 2.54mm double row")
   (fp_text reference J2 (at -1.27 -2.77) (layer F.SilkS)
     (effects (font (size 1 1) (thickness 0.15)))
